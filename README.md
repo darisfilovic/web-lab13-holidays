@@ -20,3 +20,7 @@ vendor/bin/phpunit                   # the unit tests
 - GitHub Actions (`.github/workflows/ci.yml`) runs the tests on every push to `main` and on every pull request.
 - Railway builds the `Dockerfile` and deploys `main` only after the CI checks are green (*Wait for CI*).
 - `/api/health.php` shows which commit is live.
+
+## Red run (not deployed)
+
+https://github.com/darisfilovic/web-lab13-holidays/actions/runs/52772269407
