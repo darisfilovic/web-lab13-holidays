@@ -2,7 +2,7 @@
 
 ![CI](https://github.com/darisfilovic/web-lab13-holidays/actions/workflows/ci.yml/badge.svg)
 
-**Live:** (added after the first deploy)
+**Live:** https://web-lab13-holidays-production-5093b85d.up.railway.app
 
 Shows the public holidays of a country for a chosen year. The page calls our endpoint
 `api/holidays.php?country=BA&year=2027`, and the endpoint calls the [Nager.Date](https://date.nager.at/) API.
